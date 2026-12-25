@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T17:37:18.994615+00:00",
+  "generated_at": "2026-12-25T17:33:23.576683+00:00",
   "stocks": {
     "ADANIENT": {
       "symbol": "ADANIENT",
@@ -7,7 +7,7 @@
       "change": 1.19,
       "rsi": 8,
       "macdVal": -99.75,
-      "volume": 2808062,
+      "volume": 2805688,
       "avgVol": 5658347,
       "prices": [
         2714.5,
@@ -362,7 +362,7 @@
       "change": -1.46,
       "rsi": 10,
       "macdVal": -16.76,
-      "volume": 2317490,
+      "volume": 2273381,
       "avgVol": 2704452,
       "prices": [
         1907.0,
@@ -717,7 +717,7 @@
       "change": -0.28,
       "rsi": 62,
       "macdVal": 198.04,
-      "volume": 276365,
+      "volume": 271163,
       "avgVol": 342351,
       "prices": [
         8604.0,
@@ -1071,7 +1071,7 @@
       "change": -1.79,
       "rsi": 37,
       "macdVal": -2.52,
-      "volume": 271302,
+      "volume": 271326,
       "avgVol": 853195,
       "prices": [
         2550.3,
@@ -1426,7 +1426,7 @@
       "change": -0.56,
       "rsi": 37,
       "macdVal": 13.89,
-      "volume": 4426928,
+      "volume": 4304562,
       "avgVol": 6179129,
       "prices": [
         1336.4,
@@ -1780,7 +1780,7 @@
       "change": 0.34,
       "rsi": 62,
       "macdVal": -46.24,
-      "volume": 238829,
+      "volume": 238879,
       "avgVol": 399881,
       "prices": [
         11040.0,
@@ -2134,7 +2134,7 @@
       "change": -1.1,
       "rsi": 54,
       "macdVal": 5.02,
-      "volume": 3315962,
+      "volume": 3203131,
       "avgVol": 6543385,
       "prices": [
         1078.8,
@@ -2488,7 +2488,7 @@
       "change": -0.12,
       "rsi": 60,
       "macdVal": 2.93,
-      "volume": 311238,
+      "volume": 311276,
       "avgVol": 1010735,
       "prices": [
         1845.0,
@@ -2843,7 +2843,7 @@
       "change": -2.72,
       "rsi": 43,
       "macdVal": 5.57,
-      "volume": 18707525,
+      "volume": 18519719,
       "avgVol": 12356078,
       "prices": [
         399.0,
@@ -3197,7 +3197,7 @@
       "change": -2.51,
       "rsi": 27,
       "macdVal": -17.34,
-      "volume": 6686330,
+      "volume": 6523761,
       "avgVol": 6229071,
       "prices": [
         2109.0,
@@ -3553,7 +3553,7 @@
       "change": -1.78,
       "rsi": 60,
       "macdVal": 33.77,
-      "volume": 1913396,
+      "volume": 1890179,
       "avgVol": 2026501,
       "prices": [
         1419.9,
@@ -3907,7 +3907,7 @@
       "change": 0.16,
       "rsi": 44,
       "macdVal": -2.3,
-      "volume": 3817101,
+      "volume": 3730560,
       "avgVol": 7331045,
       "prices": [
         406.3,
@@ -4261,7 +4261,7 @@
       "change": -1.15,
       "rsi": 41,
       "macdVal": -5.44,
-      "volume": 2529567,
+      "volume": 2516965,
       "avgVol": 2569674,
       "prices": [
         1377.0,
@@ -4615,7 +4615,7 @@
       "change": -0.82,
       "rsi": 67,
       "macdVal": 153.93,
-      "volume": 179797,
+      "volume": 175729,
       "avgVol": 453406,
       "prices": [
         7592.0,
@@ -4969,7 +4969,7 @@
       "change": -0.82,
       "rsi": 72,
       "macdVal": 12.4,
-      "volume": 11288274,
+      "volume": 11092920,
       "avgVol": 23616126,
       "prices": [
         361.1,
@@ -5324,7 +5324,7 @@
       "change": 0.66,
       "rsi": 62,
       "macdVal": 4.88,
-      "volume": 768119,
+      "volume": 752209,
       "avgVol": 622000,
       "prices": [
         3156.7,
@@ -5679,7 +5679,7 @@
       "change": -2.18,
       "rsi": 45,
       "macdVal": 6.55,
-      "volume": 1574716,
+      "volume": 1514113,
       "avgVol": 3647236,
       "prices": [
         1395.0,
@@ -6034,7 +6034,7 @@
       "change": -0.6,
       "rsi": 48,
       "macdVal": 16.38,
-      "volume": 16027034,
+      "volume": 15537659,
       "avgVol": 27869388,
       "prices": [
         806.6,
@@ -6388,7 +6388,7 @@
       "change": -0.71,
       "rsi": 54,
       "macdVal": 5.0,
-      "volume": 795611,
+      "volume": 765831,
       "avgVol": 2505635,
       "prices": [
         573.55,
@@ -6742,7 +6742,7 @@
       "change": -0.38,
       "rsi": 41,
       "macdVal": -42.24,
-      "volume": 245169,
+      "volume": 239373,
       "avgVol": 759505,
       "prices": [
         5345.0,
@@ -7096,7 +7096,7 @@
       "change": 0.2,
       "rsi": 56,
       "macdVal": -0.35,
-      "volume": 3185643,
+      "volume": 3101057,
       "avgVol": 5925744,
       "prices": [
         962.3,
@@ -7450,7 +7450,7 @@
       "change": -2.92,
       "rsi": 35,
       "macdVal": 31.86,
-      "volume": 1109447,
+      "volume": 1073395,
       "avgVol": 1962358,
       "prices": [
         2003.4,
@@ -7804,7 +7804,7 @@
       "change": -0.13,
       "rsi": 41,
       "macdVal": 19.12,
-      "volume": 8214119,
+      "volume": 8030941,
       "avgVol": 11931961,
       "prices": [
         1571.6,
@@ -8158,7 +8158,7 @@
       "change": 2.2,
       "rsi": 73,
       "macdVal": 20.96,
-      "volume": 4649702,
+      "volume": 4624480,
       "avgVol": 2919632,
       "prices": [
         900.0,
@@ -8513,7 +8513,7 @@
       "change": -2.03,
       "rsi": 35,
       "macdVal": -11.03,
-      "volume": 6216949,
+      "volume": 6044106,
       "avgVol": 11297797,
       "prices": [
         1155.0,
@@ -8867,7 +8867,7 @@
       "change": -2.44,
       "rsi": 43,
       "macdVal": 2.91,
-      "volume": 13337358,
+      "volume": 13117553,
       "avgVol": 13585837,
       "prices": [
         285.0,
@@ -9221,7 +9221,7 @@
       "change": -0.68,
       "rsi": 24,
       "macdVal": -4.48,
-      "volume": 7908596,
+      "volume": 7752610,
       "avgVol": 10602405,
       "prices": [
         230.6,
@@ -9576,7 +9576,7 @@
       "change": 0.17,
       "rsi": 52,
       "macdVal": -0.27,
-      "volume": 962440,
+      "volume": 916962,
       "avgVol": 1761550,
       "prices": [
         1353.3,
@@ -9930,7 +9930,7 @@
       "change": -0.12,
       "rsi": 32,
       "macdVal": 6.74,
-      "volume": 8724379,
+      "volume": 8475761,
       "avgVol": 14628775,
       "prices": [
         487.7,
@@ -10284,7 +10284,7 @@
       "change": -1.53,
       "rsi": 62,
       "macdVal": 58.25,
-      "volume": 1031417,
+      "volume": 1007074,
       "avgVol": 1738022,
       "prices": [
         4212.0,
@@ -10638,7 +10638,7 @@
       "change": -1.79,
       "rsi": 57,
       "macdVal": 51.38,
-      "volume": 1617342,
+      "volume": 1581139,
       "avgVol": 1824250,
       "prices": [
         3465.0,
@@ -10992,7 +10992,7 @@
       "change": -1.63,
       "rsi": 39,
       "macdVal": 123.42,
-      "volume": 262422,
+      "volume": 256444,
       "avgVol": 372284,
       "prices": [
         13185.0,
@@ -11347,7 +11347,7 @@
       "change": -0.97,
       "rsi": 46,
       "macdVal": 2.08,
-      "volume": 1158065,
+      "volume": 1133670,
       "avgVol": 1124165,
       "prices": [
         1288.0,
@@ -11701,7 +11701,7 @@
       "change": -1.0,
       "rsi": 43,
       "macdVal": -0.46,
-      "volume": 8376102,
+      "volume": 8166969,
       "avgVol": 9983011,
       "prices": [
         327.0,
@@ -12055,7 +12055,7 @@
       "change": -0.62,
       "rsi": 37,
       "macdVal": -1.66,
-      "volume": 5959235,
+      "volume": 5665357,
       "avgVol": 9818582,
       "prices": [
         226.8,
@@ -12409,7 +12409,7 @@
       "change": -0.15,
       "rsi": 59,
       "macdVal": 1.47,
-      "volume": 5380949,
+      "volume": 5152781,
       "avgVol": 10603837,
       "prices": [
         263.75,
@@ -12763,7 +12763,7 @@
       "change": -0.5,
       "rsi": 9,
       "macdVal": -23.07,
-      "volume": 9095754,
+      "volume": 8846107,
       "avgVol": 15855956,
       "prices": [
         1335.4,
@@ -13118,7 +13118,7 @@
       "change": -0.25,
       "rsi": 28,
       "macdVal": -6.7,
-      "volume": 470297,
+      "volume": 455397,
       "avgVol": 922804,
       "prices": [
         1767.0,
@@ -13473,7 +13473,7 @@
       "change": 0.02,
       "rsi": 40,
       "macdVal": 2.64,
-      "volume": 6344698,
+      "volume": 6214124,
       "avgVol": 10424067,
       "prices": [
         1061.2,
@@ -13827,7 +13827,7 @@
       "change": -0.23,
       "rsi": 37,
       "macdVal": -17.26,
-      "volume": 3058576,
+      "volume": 2996610,
       "avgVol": 10399996,
       "prices": [
         969.15,
@@ -14181,7 +14181,7 @@
       "change": -1.09,
       "rsi": 82,
       "macdVal": 75.37,
-      "volume": 1196415,
+      "volume": 1163659,
       "avgVol": 2858284,
       "prices": [
         1902.3,
@@ -14536,7 +14536,7 @@
       "change": -1.7,
       "rsi": 56,
       "macdVal": 14.67,
-      "volume": 396705,
+      "volume": 380286,
       "avgVol": 1185066,
       "prices": [
         1093.0,
@@ -14890,7 +14890,7 @@
       "change": -0.57,
       "rsi": 40,
       "macdVal": -3.31,
-      "volume": 14565496,
+      "volume": 14133897,
       "avgVol": 26965456,
       "prices": [
         189.28,
@@ -15244,7 +15244,7 @@
       "change": -1.0,
       "rsi": 43,
       "macdVal": 6.77,
-      "volume": 2066077,
+      "volume": 2006973,
       "avgVol": 3657203,
       "prices": [
         2472.1,
@@ -15598,7 +15598,7 @@
       "change": -3.61,
       "rsi": 45,
       "macdVal": 9.29,
-      "volume": 4427980,
+      "volume": 4369800,
       "avgVol": 5469239,
       "prices": [
         894.25,
@@ -15953,7 +15953,7 @@
       "change": -1.42,
       "rsi": 63,
       "macdVal": 24.18,
-      "volume": 362271,
+      "volume": 348935,
       "avgVol": 1136344,
       "prices": [
         4970.0,
@@ -16307,7 +16307,7 @@
       "change": 0.23,
       "rsi": 34,
       "macdVal": 11.5,
-      "volume": 669609,
+      "volume": 654253,
       "avgVol": 1414037,
       "prices": [
         3222.7,
@@ -16661,7 +16661,7 @@
       "change": -1.11,
       "rsi": 48,
       "macdVal": -56.75,
-      "volume": 166727,
+      "volume": 162629,
       "avgVol": 240593,
       "prices": [
         12362.0,
@@ -17015,7 +17015,7 @@
       "change": -2.64,
       "rsi": 32,
       "macdVal": -1.2,
-      "volume": 5560816,
+      "volume": 5404701,
       "avgVol": 11065750,
       "prices": [
         197.99,
